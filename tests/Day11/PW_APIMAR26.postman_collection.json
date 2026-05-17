@@ -1,0 +1,539 @@
+{
+  "info": {
+    "_postman_id": "8a96e65e-6d4f-4085-9b75-9e7b65a6e84f",
+    "name": "PW_APIMAR26",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "23239426"
+  },
+  "item": [
+    {
+      "name": "ServiceNow",
+      "item": [
+        {
+          "name": "Create record",
+          "request": {
+            "auth": {
+              "type": "basic",
+              "basic": [
+                {
+                  "key": "password",
+                  "value": "AupH4z@O+Hp5",
+                  "type": "string"
+                },
+                {
+                  "key": "username",
+                  "value": "admin",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"short_description\": \"raising issue through postman\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "https://dev324532.service-now.com/api/now/table/incident",
+              "protocol": "https",
+              "host": [
+                "dev324532",
+                "service-now",
+                "com"
+              ],
+              "path": [
+                "api",
+                "now",
+                "table",
+                "incident"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Update record",
+          "protocolProfileBehavior": {
+            "disabledSystemHeaders": {
+              "content-type": true
+            }
+          },
+          "request": {
+            "auth": {
+              "type": "basic",
+              "basic": [
+                {
+                  "key": "password",
+                  "value": "AupH4z@O+Hp5",
+                  "type": "string"
+                },
+                {
+                  "key": "username",
+                  "value": "admin",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "PATCH",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"description\": \"updating the resource\"\r\n}"
+            },
+            "url": {
+              "raw": "https://dev324532.service-now.com/api/now/table/incident/f10adc6a83e44310237b5ec6feaad304",
+              "protocol": "https",
+              "host": [
+                "dev324532",
+                "service-now",
+                "com"
+              ],
+              "path": [
+                "api",
+                "now",
+                "table",
+                "incident",
+                "f10adc6a83e44310237b5ec6feaad304"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Fetch all incidents",
+          "request": {
+            "auth": {
+              "type": "basic",
+              "basic": [
+                {
+                  "key": "password",
+                  "value": "AupH4z@O+Hp5",
+                  "type": "string"
+                },
+                {
+                  "key": "username",
+                  "value": "admin",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "https://dev324532.service-now.com/api/now/table/incident",
+              "protocol": "https",
+              "host": [
+                "dev324532",
+                "service-now",
+                "com"
+              ],
+              "path": [
+                "api",
+                "now",
+                "table",
+                "incident"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Delete record",
+          "request": {
+            "auth": {
+              "type": "basic",
+              "basic": [
+                {
+                  "key": "password",
+                  "value": "AupH4z@O+Hp5",
+                  "type": "string"
+                },
+                {
+                  "key": "username",
+                  "value": "admin",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "https://dev324532.service-now.com/api/now/table/incident/f10adc6a83e44310237b5ec6feaad304",
+              "protocol": "https",
+              "host": [
+                "dev324532",
+                "service-now",
+                "com"
+              ],
+              "path": [
+                "api",
+                "now",
+                "table",
+                "incident",
+                "f10adc6a83e44310237b5ec6feaad304"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Specific incident",
+          "request": {
+            "auth": {
+              "type": "basic",
+              "basic": [
+                {
+                  "key": "password",
+                  "value": "AupH4z@O+Hp5",
+                  "type": "string"
+                },
+                {
+                  "key": "username",
+                  "value": "admin",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "https://dev324532.service-now.com/api/now/table/incident/8d6246c7c0a80164012fb063cecd4ace",
+              "protocol": "https",
+              "host": [
+                "dev324532",
+                "service-now",
+                "com"
+              ],
+              "path": [
+                "api",
+                "now",
+                "table",
+                "incident",
+                "8d6246c7c0a80164012fb063cecd4ace"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "New Request",
+          "request": {
+            "method": "GET",
+            "header": []
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Salesforce",
+      "item": [
+        {
+          "name": "Generate Token",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "var response=pm.response.json();\r",
+                  "var token=response.access_token;\r",
+                  "\r",
+                  "pm.environment.set(\"token\", token);\r",
+                  "\r",
+                  "var gltoken=response.access_token;\r",
+                  "pm.globals.set(\"gltoken\", gltoken);\r",
+                  "\r",
+                  "var inst_url=response.instance_url\r",
+                  "\r",
+                  "pm.globals.set(\"instUrl\",inst_url)"
+                ],
+                "type": "text/javascript",
+                "packages": {},
+                "requests": {}
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "",
+                "value": "",
+                "type": "text",
+                "disabled": true
+              }
+            ],
+            "body": {
+              "mode": "urlencoded",
+              "urlencoded": [
+                {
+                  "key": "grant_type",
+                  "value": "password",
+                  "type": "text"
+                },
+                {
+                  "key": "client_id",
+                  "value": "3MVG9rZjd7MXFdLhTFd7jYNtTiu5DzDqdNCte5DvFnv7tbIspjQ9CGPizYGUq7h6T69VSmfqxT9yY2NS7tz84",
+                  "type": "text"
+                },
+                {
+                  "key": "client_secret",
+                  "value": "09FE1EF4BDD93B17821073243A441F8A780A639C21D925B575C1112A3F5E0DBE",
+                  "type": "text"
+                },
+                {
+                  "key": "username",
+                  "value": "gauthami.vn@testleaf.com",
+                  "type": "text"
+                },
+                {
+                  "key": "password",
+                  "value": "Testleaf@2026",
+                  "type": "text"
+                },
+                {
+                  "key": "",
+                  "value": "",
+                  "type": "text",
+                  "uuid": "ddb624fd-4f2b-469b-b5b8-14f0bc23ba33",
+                  "disabled": true
+                }
+              ]
+            },
+            "url": {
+              "raw": "https://login.salesforce.com/services/oauth2/token",
+              "protocol": "https",
+              "host": [
+                "login",
+                "salesforce",
+                "com"
+              ],
+              "path": [
+                "services",
+                "oauth2",
+                "token"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Create Resource",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "var res=pm.response.json();\r",
+                  "var leadId=res.id\r",
+                  "pm.collectionVariables.set(\"LeadID\",leadId)"
+                ],
+                "type": "text/javascript",
+                "packages": {},
+                "requests": {}
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{gltoken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"lastname\":\"bharathi\",\r\n    \"company\":\"Testleaf\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "https://{{instUrl}}/services/data/v66.0/sobjects/Lead",
+              "protocol": "https",
+              "host": [
+                "{{instUrl}}"
+              ],
+              "path": [
+                "services",
+                "data",
+                "v66.0",
+                "sobjects",
+                "Lead"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Update",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "00DgK000007czmP!AQEAQI.Bwmey3AhWaIS7VCS4LFh4ktvRXM_fAyq.Y8mDzxOAiRHiSpD2KioCHcXpqZIH7eB1rBzPh5xJEWJmG23KPAM6f.xl",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "PATCH",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"firstname\":\"Vidya\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "https://orgfarm-6d28dcc693-dev-ed.develop.my.salesforce.com/services/data/v66.0/sobjects/Lead/{{LeadID}}",
+              "protocol": "https",
+              "host": [
+                "orgfarm-6d28dcc693-dev-ed",
+                "develop",
+                "my",
+                "salesforce",
+                "com"
+              ],
+              "path": [
+                "services",
+                "data",
+                "v66.0",
+                "sobjects",
+                "Lead",
+                "{{LeadID}}"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Deletelead",
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "00DgK000007czmP!AQEAQI.Bwmey3AhWaIS7VCS4LFh4ktvRXM_fAyq.Y8mDzxOAiRHiSpD2KioCHcXpqZIH7eB1rBzPh5xJEWJmG23KPAM6f.xl",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "DELETE",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": ""
+            },
+            "url": {
+              "raw": "https://orgfarm-6d28dcc693-dev-ed.develop.my.salesforce.com/services/data/v66.0/sobjects/Lead/{{LeadID}}",
+              "protocol": "https",
+              "host": [
+                "orgfarm-6d28dcc693-dev-ed",
+                "develop",
+                "my",
+                "salesforce",
+                "com"
+              ],
+              "path": [
+                "services",
+                "data",
+                "v66.0",
+                "sobjects",
+                "Lead",
+                "{{LeadID}}"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get the lead",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true,
+            "disabledSystemHeaders": {
+              "content-type": true
+            }
+          },
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{gltoken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"firstname\":\"Vidya\"\r\n}"
+            },
+            "url": {
+              "raw": "https://orgfarm-6d28dcc693-dev-ed.develop.my.salesforce.com/services/data/v66.0/sobjects/Lead/{{LeadID}}",
+              "protocol": "https",
+              "host": [
+                "orgfarm-6d28dcc693-dev-ed",
+                "develop",
+                "my",
+                "salesforce",
+                "com"
+              ],
+              "path": [
+                "services",
+                "data",
+                "v66.0",
+                "sobjects",
+                "Lead",
+                "{{LeadID}}"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    }
+  ],
+  "variable": [
+    {
+      "key": "LeadID",
+      "value": ""
+    }
+  ]
+}

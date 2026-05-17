@@ -1,0 +1,17 @@
+{
+  "include": ["*.ts"],
+  "exclude": ["node_modules"],
+  "compilerOptions": {
+    "rootDir": "./",
+    "outDir": "./",
+    "module": "CommonJS",
+    "target": "ES2020",
+    "lib": ["esnext"],
+    "types": ["node", "playwright"],
+    "skipLibCheck": true
+  },
+  "ts-node": {
+    "esm": true,
+    "experimentalSpecifierResolution": "node"
+  }
+}
